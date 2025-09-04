@@ -1,0 +1,30 @@
+@layer utilities {
+    .text-stroke {
+        -webkit-text-stroke: 1px white;
+        text-stroke: 1px white;
+        color: transparent;
+    }
+    .glass-effect {
+        background: rgba(255, 255,255, 0.05);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .hover-zoom {
+        transition: transform 0.3s ease;
+    }
+    .hover-zoom:hover {
+        transform: scale(1.05);
+    }
+    .gradient-text {
+        background: linear-gradient(90deg, #00f0ff 0%, #ff4d00 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    .speaker-image {
+        background-size: cover;
+        background-position: center;
+        transition: transform 0.5s ease;
+    }
+}
